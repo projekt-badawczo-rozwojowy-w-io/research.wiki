@@ -1,4 +1,4 @@
-SLR
+SLR (http://madeyski.e-informatyka.pl/download/slr/EquivalentMutantsSLRProtocol.pdf)
 ----------------
 
 1. Research - co jest dostępne na rynku/naukowo, żeby wiedzieć w co uderzyć
